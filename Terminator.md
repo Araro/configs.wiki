@@ -20,18 +20,18 @@ On this page you will find information and keyboard shortcuts for the terminator
 | Switch to tab # | | `1` to `10` |	 
 | Switch tab | _Previous_, _Next_ | `Ctrl` + `PgUp`/`PgDn` |
 | Context menu | | `Menu Key` |
-| Help [1] | | `F1` |
-###### [1] Although as you’re reading this, I guess you figured that one out!
+| Help<sup>[1](#myfootnote1)</sup> | | `F1` |
+
 
 ### Layout
 
 | Action | Option | Default Shortcut |
 | ------ | ------ | ------ | 
-| New instance [2] | | `Super` + `I` |
+| New instance<sup>[2](#myfootnote2)</sup> | | `Super` + `I` |
 | New window | | `Shift` + `Ctrl` + `I` |
 | New Tab | | `Shift` + `Ctrl` + `T` |
 | Split terminal | _Horizontally_, _Vertically_ | `Shift` + `Ctrl` + `O`/`E` |
-| Hide window [3] | | `Shift` + `Ctrl` + `Alt` + `A` |
+| Hide window<sup>[3](#myfootnote3)</sup> | | `Shift` + `Ctrl` + `Alt` + `A` |
 | Close window | | `Shift` + `Ctrl` + `Q` |
 | Close terminal | | `Shift` + `Ctrl` + `W` |
 | Toggle fullscreen | | `F11` |
@@ -41,13 +41,17 @@ On this page you will find information and keyboard shortcuts for the terminator
 | Zoom terminal | | `Shift` + `Ctrl` + `Z` |
 | Maximise terminal | | `Shift` + `Ctrl` + `X` |
 
-
-###### [2] This is a separate process. As such, drag and drop will not work to or from this new window, or subsequent windows launched using the Shift+Ctrl+I while the focus is in the new instance.
-###### [3] Hide window will currently only work on the first window of the first terminator instance that you start. That is because at present it binds the shortcut globally (it has to, or it cannot unhide) and this can only be done once. This may change in future.
-
 ### Resetting the terminal
 
 | Action | Default Shortcut |
 | ------ | ------ | 
 | Reset | `Shift` + `Ctrl` + `R` |
 | Reset + Clear | `Shift` + `Ctrl` + `G` |
+
+
+***
+<a name="myfootnote1">[1]</a>: Although as you’re reading this, I guess you figured that one out!
+
+<a name="myfootnote2">[2]</a>: This is a separate process. As such, drag and drop will not work to or from this new window, or subsequent windows launched using the Shift+Ctrl+I while the focus is in the new instance.
+
+<a name="myfootnote3">[3]</a>: Hide window will currently only work on the first window of the first terminator instance that you start. That is because at present it binds the shortcut globally (it has to, or it cannot unhide) and this can only be done once. This may change in future.
