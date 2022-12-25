@@ -4,6 +4,7 @@
 	- `:clo[se]` - close current pane  
 	- `:ter[minal]` - open a terminal window  
 	- `K` - open man page for word under the cursor  
+        - **Tip:** Run **vimtutor** in a terminal to learn the first Vim commands.
 - ## Cursor movement  
 	- `h` - move cursor left  
 	- `j` - move cursor down  
@@ -49,7 +50,7 @@
 	- `Ctrl + f` - move forward one full screen  
 	- `Ctrl + d` - move forward 1/2 a screen  
 	- `Ctrl + u` - move back 1/2 a screen  
-	-  
+	   -  **Tip:** Prefix a cursor movement command with a number to repeat it. For example, **4j** moves down 4 lines.
 - ## Insert mode - inserting/appending text  
 	- `i` - insert before the cursor  
 	- `I` - insert at the beginning of the line  
@@ -105,7 +106,11 @@
 	- `diw` - delete (cut) word under the cursor  
 	- `daw` - delete (cut) word under the cursor and the space after or before it  
 	- `:3,5d` - delete lines starting from 3 to 5  
-	-  
+	   -  **Tip:** You can also use the following characters to specify the range:
+                    e.g.
+                    - `:.,$d` From the current line to the end of the file
+                    - `:.,1d` From the current line to the beginning of the file
+                    - `:10,$d` From the 10th line to the beginning of the file
 	- `:g/{pattern}/d` - delete all lines containing pattern  
 	- `:g!/{pattern}/d` - delete all lines not containing pattern  
 	- `d$ or D` - delete (cut) to the end of the line  
@@ -129,7 +134,7 @@
 	- `iB` - inner block with {}  
 	- `it` - inner block with <> tags  
 	- `Esc` - exit visual mode  
-	-  
+	   -  **Tip:** Instead of `b` or `B` one can also use `(` or `{` respectively.
 - ## Visual Commands  
 	- `>` - shift text right  
 	- `<` - shift text left  
@@ -163,8 +168,20 @@
 	- `"xp` - paste contents of register x  
 	- `"+y` - yank into the system clipboard register  
 	- `"+p` - paste from the system clipboard register  
-	-  
-	-  
+	-  **Tip:** Registers are being stored in ~/.viminfo, and will be loaded again on next restart of vim.
+	   -  **Tip** Special registers:
+                  -`0` last yank
+                  -`"` unnamed register, last delete or yank
+                  -`%` current file name
+                  -`#` alternate file name
+                  -`*` clipboard contents (X11 primary)
+                  -`+` clipboard contents (X11 clipboard)
+                  -`/` last search pattern
+                  -`:` last command-line
+                  -`.` last inserted text
+                  -`-` last small (less than a line) delete
+                  -`=` expression register
+                  -`_` black hole register
 - ## Search and replace  
 	- `/pattern` - search for pattern  
 	- `?pattern` - search backward for pattern  
@@ -208,7 +225,8 @@
 	- `g,` - go to newer position in change list  
 	- `g;` - go to older position in change list  
 	- `Ctrl + ]` - jump to the tag under cursor  
-	-  
+	   -  **Tip:** To jump to a mark you can either use a backtick (`) or an apostrophe ('). Using an apostrophe jumps to the beginning 
+                    (first non-blank) of the line holding the mark.
 - ## Working with multiple files  
 	- `:e[dit] file` - edit a file in a new buffer  
 	- `:bn[ext]` - go to the next buffer  
@@ -251,5 +269,6 @@
 	- `:diffthis` - make current window part of diff  
 	- `:dif[fupdate]` - update differences  
 	- `:diffo[ff]` - switch off diff mode for current window  
-	-  
-	-  
+	   -  **Tip:** The commands for folding (e.g. **za**) operate on one level. To operate on all levels, use uppercase letters (e.g. 
+                    **zA**).
+	   -  **Tip:** To view the differences of files, one can directly start Vim in diff mode by running **vimdiff** in a terminal. One can even set this as **git difftool**.
