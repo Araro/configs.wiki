@@ -1,5 +1,5 @@
 - ## Plugins  
-	- `space + nt` - `:NERDTreefind<cr>` [[Nerd Tree Find](https://github.com/preservim/nerdtree)](https://github.com/preservim/nerdtree)  
+	- `space + nt` - `:NERDTreefind<cr>` [Nerd Tree Find](https://github.com/preservim/nerdtree)  
 		-  **Tip:** Type `?` to Toggle NERD Tree's quick help.
 	- `space + m` - `:Maps` Normal Mode mappings de fzf, show all maps  
 	- `space + d` - `:Commands` Show all commands  
@@ -10,11 +10,17 @@
 	- `space + Q` - Close document without save  
 - ## Search word  
 	- `ctrl + f` - Type word to search and `ENTER`  
-		-  
+		- **Tip:** Hit `n` to search forwards for the next occurrence of word. You can press `N` to search backwards. 
 	- `space + z` - Turn off search word  
 - ## FZF  
-	-  
-	-  
+	-  Visit [FZF GitHub Repository](https://github.com/junegunn/fzf.vim) for more information.
+	-  **Requeriments:**
+        - [fzf](https://github.com/junegunn/fzf) 0.23.0 or above  
+        - For syntax-highlighted preview, install [bat](https://github.com/sharkdp/bat)  
+        - If [delta](https://github.com/dandavison/delta) is available, `GF?`, `Commits` and `BCommits` will use it to format `git diff` output.  
+        - `Ag` requires [The Silver Searcher (ag)](https://github.com/ggreer/the_silver_searcher)  
+        - `Rg` requires [ripgrep (rg)](https://github.com/BurntSushi/ripgrep)  
+        - `Tags` and `Helptags` require Perl  
 	- `space + p` - :`Files [PATH]` Files (runs `$FZF_DEFAULT_COMMAND` if defined) de fzf  
 	- `space + ag` -  `Ag` search result (`ALT-A` to select all, `ALT-D` to deselect all) de fzf  
 	- `:GFiles [OPTS]` - Git files (`git ls-files`)  
@@ -49,8 +55,9 @@
 	- `ctrl + j` - Scrolling 10 spaces down  
 	- `ctrl + k` - Scrolling 10 spaces up  
 - ## Tmux navigator  
-	-  
-	-  
+	-  Visit [Vim Tmux Navigator GitHub Repository](https://github.com/christoomey/vim-tmux-navigator) for more information.
+	-  **NOTE:** Vim Tmux Navigator requires tmux v1.8 or higher installed.
+`sudo apt install tmux`
 	- `space + ctrl + h` - Move to the left window  
 	- `space + ctrl + j` - Move to the down window  
 	- `space + ctrl + k` - Move to the up window  
