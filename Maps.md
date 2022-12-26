@@ -1,6 +1,6 @@
 - ## Plugins  
 	- `space + nt` - `:NERDTreefind<cr>` [[Nerd Tree Find](https://github.com/preservim/nerdtree)](https://github.com/preservim/nerdtree)  
-		-  
+		-  **Tip:** Type `?` to Toggle NERD Tree's quick help.
 	- `space + m` - `:Maps` Normal Mode mappings de fzf, show all maps  
 	- `space + d` - `:Commands` Show all commands  
 - ## Save and quit file  
