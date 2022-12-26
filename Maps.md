@@ -90,3 +90,22 @@
 	- `gy` - coc type definition  
 	- `gi` - coc implementation  
 	- `gr` - coc references
+- ## Easy motion  
+	- `space space + f{char}` - Find {char} to the right  
+	- `space space + F{char}` - Find {char} to the left  
+	- `space space + {char}` - Till before the {char} to the right  
+	- `space space + T{char}` - Till after the {char} to the left  
+	- `space space + w` - Beginning of word forward  
+	- `space space + W` - Beginning of WORD forward  
+	- `space space + b` - Beginning of word backward  
+	- `space space + B` - Beginning of WORD backward  
+	- `space space + e` - End of word forward  
+	- `space space + E` - End of WORD forward  
+	- `space space + ge` - End of word backward  
+	- `space space + gE` - End of WORD backward  
+	- `space space + j` - Line downward  
+	- `space space + k` - Line upward  
+	- `space space + n` - Jump to latest "/" or "?" forward  
+	- `space space + N` - Jump to latest "/" or "?" backward  
+	- `space space + s` - Find(Search) {char} forward and backward  
+	   -  **Tip:** Visit [Easy motion](https://github.com/easymotion/vim-easymotion/blob/master/doc/easymotion.txt) GitHub Repository for more information.
