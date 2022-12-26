@@ -1,0 +1,87 @@
+- # Maps  
+	- ## Plugins  
+		- `space + s`- `<Plug>(easymotion-s2)` [[Easy motion](https://github.com/easymotion/vim-easymotion)](https://github.com/easymotion/vim-easymotion)  
+		- `space + nt` - `:NERDTreefind<cr>` [[Nerd Tree Find](https://github.com/preservim/nerdtree)](https://github.com/preservim/nerdtree)  
+			-  
+		- `space + m` - `:Maps` Normal Mode mappings de fzf, show all maps  
+		- `space + d` - `:Commands` Show all commands  
+	- ## Save and quit file  
+		- `space + w` - Save document  
+		- `space + q` - Close document  
+		- `space + x` - Save and close document  
+		- `space + Q` - Close document without save  
+	- ## Search word  
+		- `ctrl + f` - Type word to search and `ENTER`  
+			-  
+		- `space + z` - Turn off search word  
+	- ## FZF  
+		-  
+		-  
+		- `space + p` - :`Files [PATH]` Files (runs `$FZF_DEFAULT_COMMAND` if defined) de fzf  
+		- `space + ag` -  `Ag` search result (`ALT-A` to select all, `ALT-D` to deselect all) de fzf  
+		- `:GFiles [OPTS]` - Git files (`git ls-files`)  
+		- `:GFiles?` - Git files (`git status`)  
+		- `space + ob` - `:Buffers`  Open buffers  
+		- `:Colors` - Color schemes  
+		- `:Ag [PATTERN]` - [ag](https://github.com/ggreer/the_silver_searcher) search result (`ALT-A` to select all, `ALT-D` to deselect all)  
+		- `:Rg [PATTERN]` - [rg](https://github.com/BurntSushi/ripgrep) search result (`ALT-A` to select all, `ALT-D` to deselect all)  
+		- `:Lines [QUERY]` - Lines in loaded buffers  
+		- `:BLines [QUERY]` - Lines in the current buffer  
+		- `:Tags [QUERY]` - Tags in the project (`ctags -R`)  
+		- `:BTags [QUERY]` - Tags in the current buffer  
+		- `:Marks` - Marks  
+		- `:Windows` - Windows  
+		- `:Locate PATTERN` - `locate` command output  
+		- `:History` - `v:oldfiles` and open buffers  
+		- `:History:` - Command history  
+		- `:History/` - Search history  
+		- `:Snippets` - Snippets ([UltiSnips](https://github.com/SirVer/ultisnips))  
+		- `:Commits` - Git commits (requires [fugitive.vim](https://github.com/tpope/vim-fugitive))  
+		- `:BCommits` - Git commits for the current buffer; visual-select lines to track changes in the range  
+		- `:Commands` - Commands  
+		- `:Maps` - Normal mode mappings  
+		- `:Helptags` - Help tags [1](https://github.com/junegunn/fzf.vim#helptags)  
+		- `:Filetypes` - File types  
+	- ## Terminal  
+		- `space + ep` - Execute python file in terminal  
+		- `CTRL + t` - Open terminal in split window  
+	- ## Split resize and scrolling  
+		- `space + >` - Resize 10 right the split window  
+		- `space + <` -Resize 10 Left the split window  
+		- `ctrl + j` - Scrolling 10 spaces down  
+		- `ctrl + k` - Scrolling 10 spaces up  
+	- ## Tmux navigator  
+		-  
+		-  
+		- `space + ctrl + h` - Move to the left window  
+		- `space + ctrl + j` - Move to the down window  
+		- `space + ctrl + k` - Move to the up window  
+		- `space + ctrl + l` - Move to the right window  
+		- `space + ctrl + g` - Move to the previous window  
+	- ## Testing  
+		- `space + t` - Test nearest  
+		- `space + T` - Test file  
+		- `space + TT` - Test Suite  
+	- ## Utilities  
+		- `space + ;` - Quick semi to the end line  
+		- `s` - Remap surround to lowercase s so it does not add an empty space  
+		- **Shorter commands**  
+			- `:tree` - Open Nerd Tree Toggle  
+			- `:find` - Open Nerd Tree Find  
+			- `:diff` - Open Gdiff  
+		- **Moving Text**  
+			- `shift + j` - Move the down line one line up  
+			- `shift + k` - Open the Vim Reference Manual  
+			- `space + k` - Change the position of actual line and the up line  
+			- `space + j` - Change the position of actual line and the down line  
+		- **Surround**  
+			- Involve text with a character  
+			- `space + shift + s` - Type the character to involve the selection  
+	- ## Tabs navigation  
+		- `space + h` - Previous tab  
+		- `space + l` - Next tab  
+	- ## COC  
+		- `gd` - coc definition  
+		- `gy` - coc type definition  
+		- `gi` - coc implementation  
+		- `gr` - coc references
