@@ -3,14 +3,14 @@ On this page you will find information and keyboard shortcuts for the terminator
 
 [Terminator's documentation](https://terminator-gtk3.readthedocs.io/en/latest/index.html)
 
-### Copy/Paste
+## Copy/Paste
 
 | Action | Default Shortcut |
 | ------ | ------ | 
 | Copy | `Shift` + `Ctrl` + `C` | 
 | Paste | `Shift` + `Ctrl` + `V` |
 
-### Navigating Around
+## Navigating Around
 
 | Action | Option | Default Shortcut |
 | ------ | ------ | ------ | 
@@ -23,7 +23,7 @@ On this page you will find information and keyboard shortcuts for the terminator
 | Help<sup>[1](#myfootnote1)</sup> | | `F1` |
 
 
-### Layout
+## Layout
 
 | Action | Option | Default Shortcut |
 | ------ | ------ | ------ | 
@@ -41,7 +41,7 @@ On this page you will find information and keyboard shortcuts for the terminator
 | Zoom terminal | | `Shift` + `Ctrl` + `Z` |
 | Maximise terminal | | `Shift` + `Ctrl` + `X` |
 
-### Resetting the terminal
+## Resetting the terminal
 
 | Action | Default Shortcut |
 | ------ | ------ | 
