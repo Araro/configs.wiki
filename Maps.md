@@ -58,11 +58,15 @@
 	-  Visit [Vim Tmux Navigator GitHub Repository](https://github.com/christoomey/vim-tmux-navigator) for more information.
 	-  **NOTE:** Vim Tmux Navigator requires tmux v1.8 or higher installed.
 `sudo apt install tmux`
-	- `space + ctrl + h` - Move to the left window  
-	- `space + ctrl + j` - Move to the down window  
-	- `space + ctrl + k` - Move to the up window  
-	- `space + ctrl + l` - Move to the right window  
-	- `space + ctrl + g` - Move to the previous window  
+	- `space`, `ctrl + h` - Move to the left window  
+        - `space`, `ctrl + j` - Move to the down window  
+        - `space `, `ctrl + k` - Move to the up window  
+        - `space`, ` ctrl + l` - Move to the right window  
+        - `space`, ` ctrl + g` - Move to the previous window  
+        - `ctrl + w`, `r` - Move the first window to the second place  
+        - `ctrl + w`, `x` - Shift actual window with the next window  
+        - `ctrl + w`, `shift + h` - Move actual window to the left  
+        - `ctrl + w`, `shift + k` - Move actual window to up side   
 - ## Testing  
 	- `space + t` - Test nearest  
 	- `space + T` - Test file  
