@@ -1,4 +1,5 @@
-- ## Plugins  
+- ## Plugins 
+        - `space + s` -  `<Plug>(easymotion-s2)` [Easy motion](https://github.com/easymotion/vim-easymotion) 
 	- `space + nt` - `:NERDTreefind<cr>` [Nerd Tree Find](https://github.com/preservim/nerdtree)  
 		-  **Tip:** Type `?` to Toggle NERD Tree's quick help.
 	- `space + m` - `:Maps` Normal Mode mappings de fzf, show all maps  
@@ -109,3 +110,40 @@
 	- `space space + N` - Jump to latest "/" or "?" backward  
 	- `space space + s` - Find(Search) {char} forward and backward  
 	   -  **Tip:** Visit [Easy motion](https://github.com/easymotion/vim-easymotion/blob/master/doc/easymotion.txt) GitHub Repository for more information.
+- ## Nerd tree  
+	- `o` - Open files, directories and bookmarks  
+	- `go` - Open selected file, but leave cursor in the NERDTree  
+	- `t` - Open selected node/bookmark in a new tab  
+	- `T` - Same as 't' but keep the focus on the current tab  
+	- `i` - Open selected file in a split window  
+	- `gi` - Same as i, but leave the cursor on the NERDTree  
+	- `s` - Open selected file in a new vsplit  
+	- `gs` - Same as s, but leave the cursor on the NERDTree  
+	- `<CR>` - User-definable custom open action  
+	- `O` - Recursively open the selected directory  
+	- `x` - Close the current nodes parent  
+	- `X` - Recursively close all children of the current node  
+	- `e` - Edit the current directory  
+	- `D` - Delete the current bookmark  
+	- `P` - Jump to the root node  
+	- `p` - Jump to current nodes parent  
+	- `K` - Jump up inside directories at the current tree depth  
+	- `J` - Jump down inside directories at the current tree depth  
+	- `<C-J>` - Jump down to next sibling of the current directory  
+	- `<C-K>` - Jump up to previous sibling of the current directory  
+	- `C` - Change the tree root to the selected directory  
+	- `u` - Move the tree root up one directory  
+	- `U` - Same as 'u' except the old root node is left open  
+	- `r` - Recursively refresh the current directory  
+	- `R` - Recursively refresh the current root  
+	- `m` - Display the NERDTree menu  
+	- `cd` - Change the CWD to the directory of the selected node  
+	- `CD` - Change tree root to the CWD  
+	- `I` - Toggle whether hidden files displayed  
+	- `f` - Toggle whether the file filters are used  
+	- `F` - Toggle whether files are displayed  
+	- `B` - Toggle whether the bookmark table is displayed  
+	- `q` - Close the NERDTree window  
+	- `A` - Zoom (maximize/minimize) the NERDTree window  
+	- `?` - Toggle the display of the quick help  
+	   -  **Tip:** Visit [NERDTree](https://github.com/preservim/nerdtree/blob/master/doc/NERDTree.txt) GitHub Repository for more information.
